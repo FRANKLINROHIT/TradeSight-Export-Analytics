@@ -1,0 +1,7 @@
+I started by reading through the TradeSight Export Analytics project brief to get a clear picture of what the company expects. The goal is to track shipments, spot compliance issues, see how currency changes affect revenue, and figure out which clients are actually the most profitable. It is mainly built for senior leadership (the CEO, CFO, and COO) so they can keep track of how the business is doing and make better decisions.
+
+Next, I went through the provided files seven CSV datasets and a data dictionary. The CSVs cover countries, exchange rates, clients, shipments, orders, products, and customers, and the data dictionary helped me understand the columns and how the main tables link together. While reviewing them, I made a note of a few things to double-check later, including missing values, duplicate records, bad formatting, and mismatched IDs.
+
+To keep the work focused, I wrote down five questions to guide the analysis: which countries bring in the most shipments and revenue, where delivery delays happen the most, how currency shifts affect revenue, which clients are the most profitable, and how many shipments have compliance issues.
+
+I also mapped out a five-week plan to stay on track with the requirements. In Week 2, I will handle country analysis and currency impact. Week 3 will cover client profitability and compliance checks. In Week 4, I will build the dashboard with at least eight KPIs, and Week 5 will go toward automating weekly reports and testing everything.
